@@ -156,26 +156,28 @@ So that I: can keep up with best practices for organization
 
 # Tags
 
-Creating a tag
-As a signed-in user I want to be able to create a new tag
-When I am on the tags page:
-I can click a create tab button
-A modal appears to name and confirm the tag
-I can assign notes to the newly created tag
-When I am on a note:
-There is a section for displaying tags where I can also create a new tag
-Deleting a tag
-As a signed-in user and owner of a note I want to be able to delete or edit tags
-  When I am on the tags page:
-There is a hover over option to delete or edit a tag
-Clicking the delete option will open a modal to confirm
+## Creating a tag
+- As a signed-in user I want to be able to create a new tag
+- When I am on the tags page:
+- I can click a create tab button
+- A modal appears to name and confirm the tag
+- I can assign notes to the newly created tag
+- When I am on a note:
+- There is a section for displaying tags where I can also create a new tag
 
-See All Tagged Notes
-As a signed-in user I want to be able to click on a tag and see all notes which share that tag
-When I am on a note with tags:
-I can click a specific tag which takes me to a page which contains all notes which share that tag
-Search For Tags
-As a signed-in user I want to be able to use a search function to enter the name of a tag and have the search results return all notes with that tag
-When I am on my home page or the tags page:
-There is a search bar to enter the tag name
+## Deleting a tag
+- As a signed-in user and owner of a note I want to be able to delete or edit tags
+- When I am on the tags page:
+- There is a hover over option to delete or edit a tag
+- Clicking the delete option will open a modal to confirm
+
+## See All Tagged Notes
+- As a signed-in user I want to be able to click on a tag and see all notes which share that tag
+- When I am on a note with tags:
+- I can click a specific tag which takes me to a page which contains all notes which share that tag
+
+## Search For Tags
+- As a signed-in user I want to be able to use a search function to enter the name of a tag and have the search results return all notes with that tag
+- When I am on my home page or the tags page:
+- There is a search bar to enter the tag name
 
