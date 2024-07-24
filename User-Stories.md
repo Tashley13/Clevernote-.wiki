@@ -109,3 +109,50 @@
       - I can click a delete button that is visible on hover
       - A confirmation modal pops up to confirm the delete
 
+# Notes
+
+## Create
+**Title**: Create a Note
+As a user…
+I want to: be able to create a new note
+So that I: can keep organized
+
+**Acceptance Criteria**:
+* When I am logged in, I should be able to always create a new note from the navigation menu
+* When I click on the button to create a new note, I should be navigated to the notes section
+* Notes should be ordered by date (descending)
+
+## Read
+**Title**: View a note
+As a user…
+I want to: be able to view all of my notes in one place
+So that I: can visualize all of my most recent notes
+
+**Acceptance Criteria**:
+* When I am logged in and click on the ‘Notes’ button I should be able to view my notes in descending order
+* When I am logged in and on the Home page, I want to see the top 3 most recent notes and be able to interact with them
+
+## Update
+**Title**: Update a note
+As a user…
+I want to: be able to edit any of the notes I created
+So that I: can change and update any necessary information
+
+**Acceptance Criteria**:
+* When I am logged in and click on the ‘Notes’ button my most recent note should be pulled up and ready to be edited
+* When I click on any of my notes, it should fill the doc screen with its contents ready to be edited
+* When editing I want to be able to edit the font, page layout, etc.
+* Edits should remain upon refresh and navigation from and to the edited note
+
+## Delete
+**Title**: Delete a note
+As a user…
+I want to: be able to delete any of my notes
+So that I: can keep up with best practices for organization
+
+**Acceptance Criteria**:
+* When I click on a note, I want the option to delete to be in a dropdown with no confirmation
+* Note should be deleted without refresh
+
+
+
