@@ -81,3 +81,31 @@
 - Given I am logged in, when I navigate to the "Tasks" section, I should see filter options for task status.
 - I should be able to select a status (e.g., pending, completed) and see only tasks with that status in the list.
 - The filter should be applied immediately, and I should be able to clear the filter to see all tasks again.
+
+# Notebooks
+
+## Creating a Notebook
+  - As a signed-in user, I want to be able to create a new notebook
+    - When I click on the notebooks link in the dashboard nav, a create notebook modal should pop-up.
+      - I should be able to input a valid name and create a new notebook
+
+## Viewing my Notebooks
+  - As a signed-in user and the owner of the notebooks, I want to be able to view a list of my notebooks
+    - When I am on the ‘/notebooks’ page:
+      - I can read and access all of my notebooks
+    - When I am on the ‘/notebooks/:id’
+      - I can see all of my notes in the selected notebook
+
+## Update a Notebook
+  - As a signed-in user and the owner of the notebook, I want to be able to update my notebook
+    - When I am on the ‘/notebooks’ page:
+      - I can click an edit button that is visible on hover
+        - This should bring me to the ‘/notebooks/:id/edit’ page
+          - So I can edit the notebook
+
+## Deleting a Notebook
+  - As a signed-in user and the owner of the notebook, I want to be able to delete my notebook
+    - When I am on the ‘/notebooks’ page:
+      - I can click a delete button that is visible on hover
+      - A confirmation modal pops up to confirm the delete
+
