@@ -113,6 +113,7 @@
 
 ## Create
 **Title**: Create a Note
+
 As a user…
 I want to: be able to create a new note
 So that I: can keep organized
@@ -124,6 +125,7 @@ So that I: can keep organized
 
 ## Read
 **Title**: View a note
+
 As a user…
 I want to: be able to view all of my notes in one place
 So that I: can visualize all of my most recent notes
@@ -134,6 +136,7 @@ So that I: can visualize all of my most recent notes
 
 ## Update
 **Title**: Update a note
+
 As a user…
 I want to: be able to edit any of the notes I created
 So that I: can change and update any necessary information
@@ -146,6 +149,7 @@ So that I: can change and update any necessary information
 
 ## Delete
 **Title**: Delete a note
+
 As a user…
 I want to: be able to delete any of my notes
 So that I: can keep up with best practices for organization
