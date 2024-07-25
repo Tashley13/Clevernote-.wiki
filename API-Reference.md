@@ -1,8 +1,8 @@
-## Notebooks
+# Notebooks
 
-## Tasks
+# Tasks
 
-## Notes
+# Notes
 ## **Get notes of current user - Returns all the notes of the current user**
 
 Require Authentication: true
@@ -204,4 +204,4 @@ _Content-Type: application/json_
 > * last_updated
 
 
-## Tags
+# Tags
