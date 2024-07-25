@@ -72,6 +72,10 @@ A logged-in user can create a new task.
 
 
 
+
+
+
+
 ####
 
 #### View All Tasks
@@ -149,6 +153,9 @@ A logged-in user can view all of their tasks.
 
 
 
+
+
+
 ### View a Single Task
 
 A logged-in user can view a specific task.
@@ -193,6 +200,10 @@ A logged-in user can view a specific task.
 "message": "Task not found"
 
 }
+
+
+
+
 
 
 
@@ -267,6 +278,8 @@ A logged-in user can update an existing task.
 
 
 
+
+
 #### Delete a Task
 
 A logged-in user can delete a task.
@@ -303,6 +316,9 @@ A logged-in user can delete a task.
 "message": "Task not found"
 
 }
+
+
+
 
 
 
@@ -369,6 +385,9 @@ A logged-in user can mark a task as completed.
 
 
 
+
+
+
 ### Search Tasks by Title
 
 A logged-in user can search for tasks by title.
@@ -426,6 +445,9 @@ A logged-in user can search for tasks by title.
 
 
 
+
+
+
 ### Filtering Tasks by Status
 
 A logged-in user can filter tasks by their status.
@@ -480,6 +502,9 @@ A logged-in user can filter tasks by their status.
 "message": "No tasks found"
 
 }
+
+
+
 
 
 
