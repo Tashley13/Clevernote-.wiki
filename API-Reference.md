@@ -11,7 +11,7 @@ A logged-in user can create a new task.
 Require Authentication: True
 
 **Request Body:**
-```json
+
 {
 
 "title": "Buy groceries",
@@ -23,7 +23,6 @@ Require Authentication: True
 "due_date": "2024-08-01"
 
 }
-```json
 
 **Response:**
 
@@ -32,13 +31,12 @@ Require Authentication: True
 **Headers: Content-Type: application/json**
 
 Body:
-```json
 
 {
 
 "id": 1,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Buy groceries",
 
@@ -46,11 +44,11 @@ Body:
 
 "status": "pending",
 
-"due\_date": "2024-08-01",
+"due_date": "2024-08-01",
 
-"created\_at": "2024-07-24T14:15:22Z",
+"created_at": "2024-07-24T14:15:22Z",
 
-"updated\_at": "2024-07-24T14:15:22Z"
+"updated_at": "2024-07-24T14:15:22Z"
 
 }
 
@@ -61,7 +59,6 @@ Body:
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -88,7 +85,6 @@ Require Authentication: True
 **Headers: Content-Type: application/json**
 
 **Body:**
-```json
 
 [
 
@@ -116,7 +112,7 @@ Require Authentication: True
 
 "id": 2,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Finish project",
 
@@ -124,11 +120,11 @@ Require Authentication: True
 
 "status": "completed",
 
-"due\_date": "2024-07-25",
+"due_date": "2024-07-25",
 
-"created\_at": "2024-07-24T14:20:22Z",
+"created_at": "2024-07-24T14:20:22Z",
 
-"updated\_at": "2024-07-24T14:20:22Z"
+"updated_at": "2024-07-24T14:20:22Z"
 
 }
 
@@ -178,10 +174,7 @@ Require Authentication: True
 
 **Error Response:**
 
-**Status Code:** 404 **Headers:** Content-Type: application/json 
-
-**Body:**
-```json
+**Status Code:** 404 **Headers:** Content-Type: application/json **Body:**
 
 {
 
@@ -198,7 +191,6 @@ A logged-in user can update an existing task.
 **Require Authentication:** True
 
 **Request Body:**
-```json
 
 {
 
@@ -208,7 +200,7 @@ A logged-in user can update an existing task.
 
 "status": "pending",
 
-"due\_date": "2024-08-02"
+"due_date": "2024-08-02"
 
 }
 
@@ -219,7 +211,6 @@ A logged-in user can update an existing task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -248,7 +239,6 @@ A logged-in user can update an existing task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -273,7 +263,6 @@ Require Authentication: True
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -288,7 +277,6 @@ Require Authentication: True
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -305,7 +293,6 @@ A logged-in user can mark a task as completed.
 Require Authentication: True
 
 **Request Body:**
-```json
 
 {
 
@@ -320,7 +307,6 @@ Require Authentication: True
 **Headers: Content-Type: application/json**
 
 **Body:**
-```json
 
 {
 
@@ -349,7 +335,6 @@ Require Authentication: True
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -374,7 +359,6 @@ Require Authentication: True
 **Headers: Content-Type: applicaiton/json**
 
 **Body:**
-```json
 
 [
 
@@ -407,7 +391,6 @@ Require Authentication: True
 **Headers:** Content-Type: application/json
 
 **Body:**
-```json
 
 {
 
@@ -430,7 +413,7 @@ Status Code: 200
 Headers: Content-Type: appilcation/json
 
 Body:
-```json
+
 [
 
 {
