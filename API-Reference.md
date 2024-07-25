@@ -2,6 +2,263 @@
 
 # Tasks
 
+#### Create a New Task
+
+A logged-in user can create a new task.
+
+**POST** `/api/tasks`
+
+**Request Body:**
+
+{
+
+"title": "Buy groceries",
+
+"description": "Get milk, bread, and eggs",
+
+"status": "pending",
+
+"due\_date": "2024-08-01"
+
+}
+
+**Response:**
+
+{
+
+"id": 1,
+
+"user\_id": 1,
+
+"title": "Buy groceries",
+
+"description": "Get milk, bread, and eggs",
+
+"status": "pending",
+
+"due\_date": "2024-08-01",
+
+"created\_at": "2024-07-24T14:15:22Z",
+
+"updated\_at": "2024-07-24T14:15:22Z"
+
+}
+
+#### View All Tasks
+
+A logged-in user can view all of their tasks.
+
+**GET**`/api/tasks`
+
+**Response:**
+
+\[
+
+{
+
+"id": 1,
+
+"user\_id": 1,
+
+"title": "Buy groceries",
+
+"description": "Get milk, bread, and eggs",
+
+"status": "pending",
+
+"due\_date": "2024-08-01",
+
+"created\_at": "2024-07-24T14:15:22Z",
+
+"updated\_at": "2024-07-24T14:15:22Z"
+
+},
+
+{
+
+"id": 2,
+
+"user\_id": 1,
+
+"title": "Finish project",
+
+"description": "Complete the Clevernote project",
+
+"status": "completed",
+
+"due\_date": "2024-07-25",
+
+"created\_at": "2024-07-24T14:20:22Z",
+
+"updated\_at": "2024-07-24T14:20:22Z"
+
+}
+
+\]
+
+### View a Single Task
+
+A logged-in user can view a specific task.
+
+**GET** `/api/tasks/:id`
+
+**Response:**
+
+{
+
+"id": 1,
+
+"user\_id": 1,
+
+"title": "Buy groceries",
+
+"description": "Get milk, bread, and eggs",
+
+"status": "pending",
+
+"due\_date": "2024-08-01",
+
+"created\_at": "2024-07-24T14:15:22Z",
+
+"updated\_at": "2024-07-24T14:15:22Z"
+
+}
+
+#### Update a Task
+
+A logged-in user can update an existing task.
+
+**PUT** `/api/tasks/:id`
+
+**Request Body:**
+
+{
+
+"title": "Buy groceries and vegetables",
+
+"description": "Get milk, bread, eggs, and carrots",
+
+"status": "pending",
+
+"due\_date": "2024-08-02"
+
+}
+
+#### Delete a Task
+
+A logged-in user can delete a task.
+
+**DELETE** `/api/tasks/:id`
+
+**Response:**
+
+{
+
+"message": "Task deleted successfully."
+
+}
+
+### Mark Task as Completed
+
+A logged-in user can mark a task as completed.
+
+**PATCH** `/api/tasks/:id/completed`
+
+**Request Body:**
+
+{
+
+"status": "completed"
+
+}
+
+**Response:**
+
+{
+
+"id": 1,
+
+"user\_id": 1,
+
+"title": "Buy groceries",
+
+"description": "Get milk, bread, and eggs",
+
+"status": "completed",
+
+"due\_date": "2024-08-01",
+
+"created\_at": "2024-07-24T14:15:22Z",
+
+"updated\_at": "2024-07-24T14:45:22Z"
+
+}
+
+### Search Tasks by Title
+
+A logged-in user can search for tasks by title.
+
+**GET** `/api/tasks/search?title=:title`
+
+**Response:**
+
+\[
+
+{
+
+"id": 1,
+
+"user\_id": 1,
+
+"title": "Buy groceries",
+
+"description": "Get milk, bread, and eggs",
+
+"status": "pending",
+
+"due\_date": "2024-08-01",
+
+"created\_at": "2024-07-24T14:15:22Z",
+
+"updated\_at": "2024-07-24T14:15:22Z"
+
+}
+
+\]
+
+### Filtering Tasks by Status
+
+A logged-in user can filter tasks by their status.
+
+**GET** `/api/tasks?status=:status`
+
+**Response:**
+
+\[
+
+{
+
+"id": 2,
+
+"user\_id": 1,
+
+"title": "Finish project",
+
+"description": "Complete the Clevernote project",
+
+"status": "completed",
+
+"due\_date": "2024-07-25",
+
+"created\_at": "2024-07-24T14:20:22Z",
+
+"updated\_at": "2024-07-24T14:20:22Z"
+
+}
+
+\]
+
+
 # Notes
 ## **Get notes of current user - Returns all the notes of the current user**
 
