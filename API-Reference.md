@@ -603,7 +603,7 @@ _Content-Type: application/json_
 
 }
 
-## **Update a note - update a note, autosave**
+## **Update a note - update a note**
 _**Request**_
 * Method: PUT
 * URL: /api/notes/:noteid
