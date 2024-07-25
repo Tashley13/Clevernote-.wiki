@@ -8,8 +8,10 @@ A logged-in user can create a new task.
 
 **POST** `/api/tasks`
 
-**Request Body:**
+Require Authentication: True
 
+**Request Body:**
+```json
 {
 
 "title": "Buy groceries",
@@ -18,11 +20,18 @@ A logged-in user can create a new task.
 
 "status": "pending",
 
-"due\_date": "2024-08-01"
+"due_date": "2024-08-01"
 
 }
 
 **Response:**
+
+**Status Code: 201**
+
+**Headers: Content-Type: application/json**
+
+Body:
+```json
 
 {
 
@@ -43,6 +52,25 @@ A logged-in user can create a new task.
 "updated\_at": "2024-07-24T14:15:22Z"
 
 }
+
+**Error Response:**
+
+**Status Code:** 400
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
+
+{
+
+"message": "Bad Request",
+
+"errors": { "title" : "Title is required", "description" : "Description is required" }
+
+}
+
+####
 
 #### View All Tasks
 
@@ -50,15 +78,24 @@ A logged-in user can view all of their tasks.
 
 **GET**`/api/tasks`
 
-**Response:**
+Require Authentication: True
 
-\[
+**Succesful Response:**
+
+**Status Code: 200**
+
+**Headers: Content-Type: application/json**
+
+**Body:**
+```json
+
+[
 
 {
 
 "id": 1,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Buy groceries",
 
@@ -66,11 +103,11 @@ A logged-in user can view all of their tasks.
 
 "status": "pending",
 
-"due\_date": "2024-08-01",
+"due_date": "2024-08-01",
 
-"created\_at": "2024-07-24T14:15:22Z",
+"created_at": "2024-07-24T14:15:22Z",
 
-"updated\_at": "2024-07-24T14:15:22Z"
+"updated_at": "2024-07-24T14:15:22Z"
 
 },
 
@@ -94,7 +131,19 @@ A logged-in user can view all of their tasks.
 
 }
 
-\]
+]
+
+**Status Code:** 401
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+
+{
+
+"message": "Unauthorized"
+
+}
 
 ### View a Single Task
 
@@ -102,13 +151,15 @@ A logged-in user can view a specific task.
 
 **GET** `/api/tasks/:id`
 
-**Response:**
+Require Authentication: True
+
+**Succesful Response:**
 
 {
 
 "id": 1,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Buy groceries",
 
@@ -116,11 +167,24 @@ A logged-in user can view a specific task.
 
 "status": "pending",
 
-"due\_date": "2024-08-01",
+"due_date": "2024-08-01",
 
-"created\_at": "2024-07-24T14:15:22Z",
+"created_at": "2024-07-24T14:15:22Z",
 
-"updated\_at": "2024-07-24T14:15:22Z"
+"updated_at": "2024-07-24T14:15:22Z"
+
+}
+
+**Error Response:**
+
+**Status Code:** 404 **Headers:** Content-Type: application/json 
+
+**Body:**
+```json
+
+{
+
+"message": "Task not found"
 
 }
 
@@ -130,7 +194,10 @@ A logged-in user can update an existing task.
 
 **PUT** `/api/tasks/:id`
 
+**Require Authentication:** True
+
 **Request Body:**
+```json
 
 {
 
@@ -144,13 +211,68 @@ A logged-in user can update an existing task.
 
 }
 
+**Successful Response:**
+
+**Status Code:** 200
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
+
+{
+
+"id": 1,
+
+"user_id": 1,
+
+"title": "Buy groceries and vegetables",
+
+"description": "Get milk, bread, eggs, and carrots",
+
+"status": "pending",
+
+"due_date": "2024-08-02",
+
+"created_at": "2024-07-24T14:15:22Z",
+
+"updated_at": "2024-07-24T14:30:22Z"
+
+}
+
+**Error Response:**
+
+**Status Code:** 400
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
+
+{
+
+"message": "Bad Request",
+
+"errors": { "title" : "Title is required", "description" : "Description is required" }
+
+}
+
 #### Delete a Task
 
 A logged-in user can delete a task.
 
 **DELETE** `/api/tasks/:id`
 
-**Response:**
+Require Authentication: True
+
+**Successful Response:**
+
+**Status Code:** 200
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
 
 {
 
@@ -158,13 +280,31 @@ A logged-in user can delete a task.
 
 }
 
+**Error Response:**
+
+**Status Code:** 404
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
+
+{
+
+"message": "Task not found"
+
+}
+
 ### Mark Task as Completed
 
 A logged-in user can mark a task as completed.
 
-**PATCH** `/api/tasks/:id/completed`
+**PUT** `/api/tasks/:id/completed`
+
+Require Authentication: True
 
 **Request Body:**
+```json
 
 {
 
@@ -172,13 +312,20 @@ A logged-in user can mark a task as completed.
 
 }
 
-**Response:**
+**Succesful Response:**
+
+**Status Code: 200**
+
+**Headers: Content-Type: application/json**
+
+**Body:**
+```json
 
 {
 
 "id": 1,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Buy groceries",
 
@@ -186,11 +333,28 @@ A logged-in user can mark a task as completed.
 
 "status": "completed",
 
-"due\_date": "2024-08-01",
+"due_date": "2024-08-01",
 
-"created\_at": "2024-07-24T14:15:22Z",
+"created_at": "2024-07-24T14:15:22Z",
 
-"updated\_at": "2024-07-24T14:45:22Z"
+"updated_at": "2024-07-24T14:45:22Z"
+
+}
+
+**Error Response:**
+
+**Status Code:** 400
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
+
+{
+
+"message": "Bad Request",
+
+"errors": { "status" : "Status is required" }
 
 }
 
@@ -200,15 +364,24 @@ A logged-in user can search for tasks by title.
 
 **GET** `/api/tasks/search?title=:title`
 
-**Response:**
+Require Authentication: True
 
-\[
+**Successful Response:**
+
+**Status Code: 200**
+
+**Headers: Content-Type: applicaiton/json**
+
+**Body:**
+```json
+
+[
 
 {
 
 "id": 1,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Buy groceries",
 
@@ -216,15 +389,30 @@ A logged-in user can search for tasks by title.
 
 "status": "pending",
 
-"due\_date": "2024-08-01",
+"due_date": "2024-08-01",
 
-"created\_at": "2024-07-24T14:15:22Z",
+"created_at": "2024-07-24T14:15:22Z",
 
-"updated\_at": "2024-07-24T14:15:22Z"
+"updated_at": "2024-07-24T14:15:22Z"
 
 }
 
-\]
+]
+
+**Error Response:**
+
+**Status Code:** 404
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+```json
+
+{
+
+"message": "No tasks found"
+
+}
 
 ### Filtering Tasks by Status
 
@@ -232,15 +420,23 @@ A logged-in user can filter tasks by their status.
 
 **GET** `/api/tasks?status=:status`
 
-**Response:**
+Require Authentication: True
 
-\[
+Succesful Response:
+
+Status Code: 200
+
+Headers: Content-Type: appilcation/json
+
+Body:
+```json
+[
 
 {
 
 "id": 2,
 
-"user\_id": 1,
+"user_id": 1,
 
 "title": "Finish project",
 
@@ -248,16 +444,29 @@ A logged-in user can filter tasks by their status.
 
 "status": "completed",
 
-"due\_date": "2024-07-25",
+"due_date": "2024-07-25",
 
-"created\_at": "2024-07-24T14:20:22Z",
+"created_at": "2024-07-24T14:20:22Z",
 
-"updated\_at": "2024-07-24T14:20:22Z"
+"updated_at": "2024-07-24T14:20:22Z"
 
 }
 
-\]
+]
 
+**Error Response:**
+
+**Status Code:** 404
+
+**Headers:** Content-Type: application/json
+
+**Body:**
+
+{
+
+"message": "No tasks found"
+
+}
 
 # Notes
 ## **Get notes of current user - Returns all the notes of the current user**
