@@ -8,7 +8,7 @@ A logged-in user can create a new task.
 
 **POST** `/api/tasks`
 
-Require Authentication: True
+**Require Authentication:** True
 
 **Request Body:**
 
@@ -24,13 +24,14 @@ Require Authentication: True
 
 }
 
+
 **Response:**
 
-**Status Code: 201**
+**Status Code:** 201
 
-**Headers: Content-Type: application/json**
+**Headers:** Content-Type: application/json
 
-Body:
+**Body:**
 
 {
 
@@ -52,6 +53,7 @@ Body:
 
 }
 
+
 **Error Response:**
 
 **Status Code:** 400
@@ -68,6 +70,8 @@ Body:
 
 }
 
+
+
 ####
 
 #### View All Tasks
@@ -76,13 +80,13 @@ A logged-in user can view all of their tasks.
 
 **GET**`/api/tasks`
 
-Require Authentication: True
+**Require Authentication:** True
 
 **Succesful Response:**
 
-**Status Code: 200**
+**Status Code:** 200
 
-**Headers: Content-Type: application/json**
+**Headers:** Content-Type: application/json
 
 **Body:**
 
@@ -130,6 +134,7 @@ Require Authentication: True
 
 ]
 
+
 **Status Code:** 401
 
 **Headers:** Content-Type: application/json
@@ -142,13 +147,15 @@ Require Authentication: True
 
 }
 
+
+
 ### View a Single Task
 
 A logged-in user can view a specific task.
 
 **GET** `/api/tasks/:id`
 
-Require Authentication: True
+**Require Authentication:** True
 
 **Succesful Response:**
 
@@ -172,15 +179,22 @@ Require Authentication: True
 
 }
 
+
 **Error Response:**
 
-**Status Code:** 404 **Headers:** Content-Type: application/json **Body:**
+**Status Code:** 404 
+
+**Headers:** Content-Type: application/json 
+
+**Body:**
 
 {
 
 "message": "Task not found"
 
 }
+
+
 
 #### Update a Task
 
@@ -203,6 +217,7 @@ A logged-in user can update an existing task.
 "due_date": "2024-08-02"
 
 }
+
 
 **Successful Response:**
 
@@ -232,6 +247,7 @@ A logged-in user can update an existing task.
 
 }
 
+
 **Error Response:**
 
 **Status Code:** 400
@@ -248,13 +264,16 @@ A logged-in user can update an existing task.
 
 }
 
+
+
+
 #### Delete a Task
 
 A logged-in user can delete a task.
 
 **DELETE** `/api/tasks/:id`
 
-Require Authentication: True
+**Require Authentication:** True
 
 **Successful Response:**
 
@@ -270,6 +289,7 @@ Require Authentication: True
 
 }
 
+
 **Error Response:**
 
 **Status Code:** 404
@@ -284,13 +304,15 @@ Require Authentication: True
 
 }
 
+
+
 ### Mark Task as Completed
 
 A logged-in user can mark a task as completed.
 
 **PUT** `/api/tasks/:id/completed`
 
-Require Authentication: True
+**Require Authentication:** True
 
 **Request Body:**
 
@@ -304,7 +326,7 @@ Require Authentication: True
 
 **Status Code: 200**
 
-**Headers: Content-Type: application/json**
+**Headers: Content-Type:** application/json
 
 **Body:**
 
@@ -328,6 +350,7 @@ Require Authentication: True
 
 }
 
+
 **Error Response:**
 
 **Status Code:** 400
@@ -344,19 +367,21 @@ Require Authentication: True
 
 }
 
+
+
 ### Search Tasks by Title
 
 A logged-in user can search for tasks by title.
 
 **GET** `/api/tasks/search?title=:title`
 
-Require Authentication: True
+**Require Authentication:** True
 
 **Successful Response:**
 
-**Status Code: 200**
+**Status Code:** 200
 
-**Headers: Content-Type: applicaiton/json**
+**Headers:** Content-Type: application/json
 
 **Body:**
 
@@ -384,6 +409,7 @@ Require Authentication: True
 
 ]
 
+
 **Error Response:**
 
 **Status Code:** 404
@@ -398,21 +424,23 @@ Require Authentication: True
 
 }
 
+
+
 ### Filtering Tasks by Status
 
 A logged-in user can filter tasks by their status.
 
 **GET** `/api/tasks?status=:status`
 
-Require Authentication: True
+**Require Authentication:** True
 
-Succesful Response:
+**Succesful Response:**
 
-Status Code: 200
+**Status Code:** 200
 
-Headers: Content-Type: appilcation/json
+**Headers:** Content-Type: application/json
 
-Body:
+**Body:**
 
 [
 
@@ -438,6 +466,7 @@ Body:
 
 ]
 
+
 **Error Response:**
 
 **Status Code:** 404
@@ -451,6 +480,8 @@ Body:
 "message": "No tasks found"
 
 }
+
+
 
 # Notes
 ## **Get notes of current user - Returns all the notes of the current user**
