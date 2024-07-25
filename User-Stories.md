@@ -1,6 +1,6 @@
 # Tasks
 
-## 1. Viewing All Tasks
+## Viewing All Tasks
 
 **Title:** View All Tasks
 
@@ -14,7 +14,7 @@
 - Tasks should be sorted by due date, with the closest due dates appearing first.
 
 
-## 2. Creating a New Task
+## Creating a New Task
 
 **Title:** Create New Task
 
@@ -28,7 +28,7 @@
 - When I submit the form, the new task should be saved and I should be redirected to the list of all tasks.
 - The new task should appear in the list with the correct details.
 
-## 3. Updating an Existing Task
+## Updating an Existing Task
 
 **Title:** Update Task
 
@@ -43,7 +43,7 @@
 - When I submit the form, the changes should be saved and I should be redirected to the list of all tasks.
 - The updated task should appear in the list with the modified details.
 
-## 4. Deleting a Task
+## Deleting a Task
 
 **Title:** Delete Task
 
@@ -56,7 +56,7 @@
 - If I confirm, the task should be removed from the list and the database.
 - If I cancel, the task should remain unchanged.
 
-## 5. Viewing Task Details
+## Viewing Task Details
 
 **Title:** View Task Details
 
@@ -69,7 +69,7 @@
 - The details page should display the task title, description, status, and due date.
 - There should be options to edit or delete the task from this page.
 
-## 6. Filtering Tasks by Status
+## Filtering Tasks by Status
 
 **Title:** Filter Tasks by Status
 
