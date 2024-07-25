@@ -7,12 +7,12 @@
 
 Require Authentication: true
 
-### Request
+_**Request**_
 * Method: GET
 * URL: /api/notes
 * Body: none
 
-### Successful Response
+_**Successful Response**_
 * Status Code: 200
 * Headers:
 _Content-Type: application/json_
@@ -46,7 +46,7 @@ _Content-Type: application/json_
 
 Require Authentication: true
 
-### Request
+_**Request**_
 * Method: POST
 *URL: /api/notes
 * Body: 
@@ -59,7 +59,7 @@ Require Authentication: true
 
 }
 
-### Successful Response
+_**Successful Response**_
 * Status Code: 201
 * Headers:
 _Content-Type: application/json_
@@ -79,7 +79,7 @@ _Content-Type: application/json_
 
 ]
 
-### Error Response
+**_Error Response_**
 * Status Code: 400
 * Headers:
 _Content-Type: application/json_
@@ -98,7 +98,7 @@ _Content-Type: application/json_
 }
 
 ## **Update a note - update a note, autosave**
-### Request
+_**Request**_
 * Method: PUT
 * URL: /api/notes/:noteid
 * Headers:
@@ -115,7 +115,7 @@ _Content-Type: application/json_
 
 }
 
-### Successful Response
+_**Successful Response**_
 * Status Code: 200
 * Headers:
 _Content-Type: application/json_
@@ -133,7 +133,7 @@ _Content-Type: application/json_
 
 }
 
-### Error Response 1
+_**Error Response 1**_
 * Status Code: 400
 * Headers:
 _Content-Type: application/json_
@@ -151,7 +151,7 @@ _Content-Type: application/json_
 
 }
 
-### Error Response 2
+**_Error Response 2_**
 * Status Code: 404
 * Headers:
 _Content-Type: application/json_
@@ -165,12 +165,12 @@ _Content-Type: application/json_
 
 Require Authentication: true
 
-### Request
+_**Request**_
 * Method: DELETE
 * URL: /api/notes/:noteid
 * Body: none
 
-### Successful Response
+_**Successful Response**_
 * Status Code: 200
 * Headers:
 _Content-Type: application/json_
@@ -180,7 +180,7 @@ _Content-Type: application/json_
 “Message” : “Note deleted successfully
 }
 
-### Error Response 
+_**Error Response **_
 * Status Code: 404
 * Headers:
 _Content-Type: application/json_
