@@ -161,7 +161,7 @@ _Content-Type: application/json_
 “Message” : “Note couldn’t be found”
 }
 
-**## Delete a note - delete a note, update shows the note was deleted without refresh**
+## **Delete a note - delete a note, update shows the note was deleted without refresh**
 
 Require Authentication: true
 
