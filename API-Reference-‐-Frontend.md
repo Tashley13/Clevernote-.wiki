@@ -113,9 +113,9 @@ Request Body:
 }
 ```
 
-#### Additional Endpoints
+#### Potential Additional Endpoints
 
-These endpoints allow for managing additional task attributes such as reminders and tags.
+These endpoints allow for managing task attributes such as reminders and tags.
 
 **POST /tasks/reminder**
 
