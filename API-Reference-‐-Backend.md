@@ -259,6 +259,8 @@ A logged-in user can create a new task.
 
 **Request Body:**
 
+```json
+
 {
 
 "title": "Buy groceries",
@@ -270,8 +272,7 @@ A logged-in user can create a new task.
 "due_date": "2024-08-01"
 
 }
-
-
+```
 **Response:**
 
 **Status Code:** 201
@@ -279,7 +280,7 @@ A logged-in user can create a new task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "id": 1,
@@ -299,8 +300,7 @@ A logged-in user can create a new task.
 "updated_at": "2024-07-24T14:15:22Z"
 
 }
-
-
+```
 **Error Response:**
 
 **Status Code:** 400
@@ -308,7 +308,7 @@ A logged-in user can create a new task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Bad Request",
@@ -316,14 +316,9 @@ A logged-in user can create a new task.
 "errors": { "title" : "Title is required", "description" : "Description is required" }
 
 }
+```
 
 
-
-
-
-
-
-####
 
 #### View All Tasks
 
@@ -340,6 +335,7 @@ A logged-in user can view all of their tasks.
 **Headers:** Content-Type: application/json
 
 **Body:**
+```json
 
 [
 
@@ -384,23 +380,20 @@ A logged-in user can view all of their tasks.
 }
 
 ]
-
+```
 
 **Status Code:** 401
 
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Unauthorized"
 
 }
-
-
-
-
+```
 
 
 ### View a Single Task
@@ -412,7 +405,7 @@ A logged-in user can view a specific task.
 **Require Authentication:** True
 
 **Succesful Response:**
-
+```json
 {
 
 "id": 1,
@@ -432,27 +425,22 @@ A logged-in user can view a specific task.
 "updated_at": "2024-07-24T14:15:22Z"
 
 }
-
+```
 
 **Error Response:**
 
-**Status Code:** 404 
+**Status Code:** 404
 
-**Headers:** Content-Type: application/json 
+**Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Task not found"
 
 }
-
-
-
-
-
-
+```
 
 #### Update a Task
 
@@ -463,7 +451,7 @@ A logged-in user can update an existing task.
 **Require Authentication:** True
 
 **Request Body:**
-
+```json
 {
 
 "title": "Buy groceries and vegetables",
@@ -475,8 +463,7 @@ A logged-in user can update an existing task.
 "due_date": "2024-08-02"
 
 }
-
-
+```
 **Successful Response:**
 
 **Status Code:** 200
@@ -484,7 +471,7 @@ A logged-in user can update an existing task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "id": 1,
@@ -504,8 +491,7 @@ A logged-in user can update an existing task.
 "updated_at": "2024-07-24T14:30:22Z"
 
 }
-
-
+```
 **Error Response:**
 
 **Status Code:** 400
@@ -513,7 +499,7 @@ A logged-in user can update an existing task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Bad Request",
@@ -521,12 +507,7 @@ A logged-in user can update an existing task.
 "errors": { "title" : "Title is required", "description" : "Description is required" }
 
 }
-
-
-
-
-
-
+```
 #### Delete a Task
 
 A logged-in user can delete a task.
@@ -542,14 +523,13 @@ A logged-in user can delete a task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Task deleted successfully."
 
 }
-
-
+```
 **Error Response:**
 
 **Status Code:** 404
@@ -557,18 +537,13 @@ A logged-in user can delete a task.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Task not found"
 
 }
-
-
-
-
-
-
+```
 ### Mark Task as Completed
 
 A logged-in user can mark a task as completed.
@@ -578,13 +553,13 @@ A logged-in user can mark a task as completed.
 **Require Authentication:** True
 
 **Request Body:**
-
+```json
 {
 
 "status": "completed"
 
 }
-
+```
 **Succesful Response:**
 
 **Status Code: 200**
@@ -592,7 +567,7 @@ A logged-in user can mark a task as completed.
 **Headers: Content-Type:** application/json
 
 **Body:**
-
+```json
 {
 
 "id": 1,
@@ -612,8 +587,7 @@ A logged-in user can mark a task as completed.
 "updated_at": "2024-07-24T14:45:22Z"
 
 }
-
-
+```
 **Error Response:**
 
 **Status Code:** 400
@@ -621,7 +595,7 @@ A logged-in user can mark a task as completed.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "Bad Request",
@@ -629,12 +603,7 @@ A logged-in user can mark a task as completed.
 "errors": { "status" : "Status is required" }
 
 }
-
-
-
-
-
-
+```
 ### Search Tasks by Title
 
 A logged-in user can search for tasks by title.
@@ -650,7 +619,7 @@ A logged-in user can search for tasks by title.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 [
 
 {
@@ -674,8 +643,7 @@ A logged-in user can search for tasks by title.
 }
 
 ]
-
-
+```
 **Error Response:**
 
 **Status Code:** 404
@@ -683,17 +651,13 @@ A logged-in user can search for tasks by title.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "No tasks found"
 
 }
-
-
-
-
-
+```
 
 ### Filtering Tasks by Status
 
@@ -710,7 +674,7 @@ A logged-in user can filter tasks by their status.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 [
 
 {
@@ -734,8 +698,7 @@ A logged-in user can filter tasks by their status.
 }
 
 ]
-
-
+```
 **Error Response:**
 
 **Status Code:** 404
@@ -743,15 +706,13 @@ A logged-in user can filter tasks by their status.
 **Headers:** Content-Type: application/json
 
 **Body:**
-
+```json
 {
 
 "message": "No tasks found"
 
 }
-
-
-
+```
 
 
 
