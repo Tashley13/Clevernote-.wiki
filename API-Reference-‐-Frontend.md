@@ -28,7 +28,7 @@
 * URL: /notes
 
 **When viewing the notes of the current user:**
-1. A note navigation bar will have all of the users notes in the default or chosen notebook (notebook name displayed up top) by creation date in descending order
+1. A note navigation bar will have all of the users notes in the default or chosen notebook (notebook name displayed up top) or with the title 'All Notes' by creation date in descending order
 2. Each note displays the title and date of creation (format options: MM/DD/YYYY or Month DD, ####)
 3. The most recent note will be displayed in the editor
 
