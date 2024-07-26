@@ -21,6 +21,13 @@
 * Content:
     * This will have a form to edit the notebook
 
+## Delete Selected Notebook
+
+* URL: "/notebooks"
+* Auth Required: True
+* Content:
+    * This will be a modal that can be accessed on the list of notebooks and when selecting a notebook.
+
 # Notes
 
 ## Notes of logged in user 
