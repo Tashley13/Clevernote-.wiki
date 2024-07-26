@@ -55,9 +55,9 @@ Request Body:
 **PUT /tasks/**
 
 -   Updates an existing task with new details.
-```json
-Request Body:
 
+Request Body:
+```json
 {
 
 "title": "Updated Task Title",
