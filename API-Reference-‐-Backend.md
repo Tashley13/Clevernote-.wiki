@@ -992,7 +992,7 @@ A logged-in user can view their notes which have a specific tag associated with 
 "Message": "Tag could not be found"
 }
 
-## **Create a tag
+## Create a tag
 
 A logged-in user can create new tags
 
