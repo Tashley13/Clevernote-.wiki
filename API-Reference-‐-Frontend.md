@@ -23,6 +23,53 @@
 
 # Notes
 
+## Notes of logged in user 
+* Method: GET
+* URL: /notes
+
+**When viewing the notes of the current user:**
+1. A note navigation bar will have all of the users notes in the default or chosen notebook (notebook name displayed up top) by creation date in descending order
+2. Each note displays the title and date of creation (format options: MM/DD/YYYY or Month DD, ####)
+3. The most recent note will be displayed in the editor
+
+
+## Create a note of logged in user
+* Method: POST
+* URL: /notes
+
+**When creating a note of the current user:**
+1. The button to create a new note should be located in the navigation bar
+2. When the 'New Note' button is clicked, the editor along with the note navigation will pop up
+3. The title and first (20) characters will show followed by '...'
+4. When the 'New Note' button is clicked again, the new note will have a placeholder title of 'Untitled' and appear above the older note in the note navigation
+
+## Update a note of logged in user
+* Method: PUT
+* URL: /notes/:noteid
+* Note: after clicking the 'New Note' button, the user should immediately be directed to the editor, specifically the title
+
+**When updating the notes of the current user:**
+1. The editor will display the title of the note at the top of the editor
+2. Below the title will be the tools of the editor, including but not limited to:
+* Font style
+* Bold
+* Italicized
+* Unordered list
+* Ordered list
+3. Below the editor tools will be the editor text screen which will:
+* allow the user to type in the designated text area and no where outside it
+* have a blinking cursor to indicate where the user is typing
+* be able to click or user arrow keys to navigate between characters
+* be able to backspace, ??select, and copy and paste??
+
+## Delete a note of logged in user
+* Method: DELETE
+* URL: /notes/:noteid
+
+**When deleting a note of the current user:**
+1. The delete button will either be an icon to the far right of the title in the editor, or accessible through a drop down menu in the same location
+2. The delete button will have a pop up confirmation with two options: 'Yes, Delete' and 'No, do not Delete'
+
 # Tasks
 
 
