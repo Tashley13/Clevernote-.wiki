@@ -216,3 +216,40 @@ Request Body:
 }
 ```
 # Tags
+
+## View all tags
+
+* URL: '/tags'
+* Method: GET
+* Auth Required: True
+* Content:
+	* By clicking the tags button on the left hand nav bar a drop down will display which shows a list of all created tags as well as a button "New Tag".
+
+
+## View Selected tag
+* URL: '/tags/:tagId'
+* Method: GET
+* Auth Required: True
+* Content:
+	* By Clicking on a tag it will navigate to a page with all notes sharing that tag on the left hand side, while the note itself is displayed on the right.
+
+## Create a tag
+* URL: '/tags'
+* Method: PUSH
+* Auth Required: True
+* Content:
+	* By Clicking the "New Tag" button a modal will appear which prompts the user for the name of the tag and has a cancel and create button.
+
+## Edit a tag
+* URL: '/tags/:tagId'
+* Method: PUT
+* Auth Required: True
+* Content: 
+	* Tags will have a drop down beside them with the options rename tag, delete tag, and remove tag from all notes. When clicked, rename tag will open a modal which prompts the user for the new name and has a cancel and create button.
+
+## Delete a tag
+* URL: '/tags/:tagId'
+* Method: DELETE
+* Auth Required: True
+* Content:
+	* On the drop down menu there will be a delete tag button which when clicked will open a modal which prompts the user to either confirm or cancel the deletion of the note.
