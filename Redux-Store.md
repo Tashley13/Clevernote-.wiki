@@ -86,9 +86,57 @@
         allIds: [1, 2, 3, 4, 5]
             },
 
-    tasks: {}.
+    tasks: {
+        byId: {
+            1: {
+                id: 1,
+                title: 'Task 1',
+                body: 'Task body 1',
+                status: true,
+                due_date: '2024-08-01',
+                priority: 1,
+                user_id: 1,
+                created_at: '2024-07-24 11:11:11',
+                updated_at: '2024-07-24 11:11:11'
+            },
+            2: {
+                id: 2,
+                title: 'Task 2',
+                body: 'Task body 2',
+                status: false,
+                due_date: '2024-08-02',
+                priority: 2,
+                user_id: 2,
+                created_at: '2024-07-24 11:11:11',
+                updated_at: '2024-07-24 11:11:11'
+            },
+            3: {
+                id: 3,
+                title: 'Task 3',
+                body: 'Task body 3',
+                status: true,
+                due_date: '2024-08-03',
+                priority: 3,
+                user_id: 1,
+                created_at: '2024-07-24 11:11:11',
+                updated_at: '2024-07-24 11:11:11'
+            },
+            4: {
+                id: 4,
+                title: 'Task 4',
+                body: 'Task body 4',
+                status: false,
+                due_date: '2024-08-04',
+                priority: 1,
+                user_id: 2,
+                created_at: '2024-07-24 11:11:11',
+                updated_at: '2024-07-24 11:11:11'
+            }
+        },
+        allIds: [1, 2, 3, 4]
+    },
 
-    tags: {}
+    tags: {},
 
 }
 ```
