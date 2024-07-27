@@ -136,7 +136,39 @@
         allIds: [1, 2, 3, 4]
     },
 
-    tags: {},
+    tags: {
+	byId: {
+		1: {
+			id: 1,
+			tagName: "Test tag 1",
+			user_id: 1,
+			createdAt: '07-24-2024 11:11:1111',
+			updatedAt: '07-24-2024 11:11:1111'
+		},
+		2: {
+			id: 2,
+			tagName: "Test tag 2",
+			user_id: 2,
+			createdAt: '07-24-2024 11:11:1111',
+			updatedAt: '07-24-2024 11:11:1111'
+		},
+		3: {
+			id: 3,
+			tagName: "Test tag 3",
+			user_id: 3,
+			createdAt: '07-24-2024 11:11:1111',
+			updatedAt: '07-24-2024 11:11:1111'
+		},
+		4: {
+			id: 4,
+			tagName: "Test tag 4",
+			user_id: 4,
+			createdAt: '07-24-2024 11:11:1111',
+			updatedAt: '07-24-2024 11:11:1111'
+		}
+	},
+	allIds: [1, 2, 3, 4]
+}
 
 }
 ```
